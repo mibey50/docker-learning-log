@@ -1,6 +1,6 @@
-# Docker & Containerization — Weekly Learning Log
+# Docker & Containerization — Learning Log
 
-A record of the Docker and containerization topics I studied this week. The course covered container fundamentals, Docker architecture, working with images and containers, networking, persistent data, Compose, and deploying a website with Nginx.
+A record of Docker and containerization topics I studied. The course covered container fundamentals, Docker architecture, working with images and containers, networking, persistent data, Compose, and deploying a website with Nginx.
 
 ## What I learned
 
